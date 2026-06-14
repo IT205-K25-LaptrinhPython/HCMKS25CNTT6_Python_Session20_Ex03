@@ -1,0 +1,15 @@
+[2026-06-14 11:46:35] - [INFO] - User viewed the match list.
+[2026-06-14 11:46:47] - [INFO] - Match M03 added successfully
+[2026-06-14 11:46:51] - [WARNING] - User tried to add a match with empty match ID.
+[2026-06-14 11:47:14] - [WARNING] - User tried to add a match with empty team name.
+[2026-06-14 11:47:37] - [INFO] - Match M02 score updated successfully
+[2026-06-14 11:48:24] - [ERROR] - Invalid score input. Error: invalid literal for int() with base 10: 'hai'
+[2026-06-14 11:48:28] - [ERROR] - Invalid score input. Error: invalid literal for int() with base 10: 'm\u1ed9t'
+[2026-06-14 11:48:29] - [INFO] - Match M02 score updated successfully
+[2026-06-14 11:48:57] - [ERROR] - Negative score input detected: -1
+[2026-06-14 11:49:00] - [INFO] - Match M02 score updated successfully
+[2026-06-14 11:49:14] - [WARNING] - User tried to update non-existing match M99
+[2026-06-14 11:49:43] - [INFO] - Match M02 score updated successfully
+[2026-06-14 11:50:03] - [INFO] - Match M02 score updated successfully
+[2026-06-14 11:50:14] - [INFO] - User generated tournament report.
+[2026-06-14 11:50:25] - [INFO] - System closed and exited by user.
